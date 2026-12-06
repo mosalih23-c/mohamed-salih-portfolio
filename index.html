@@ -1103,6 +1103,24 @@
                 <div class="project-grid">
                     <article class="project featured">
                         <div class="project-cover has-dash">
+                            <img src="assets/dashboards/global-humanitarian/01-overview-thumb.webp" alt="Global Humanitarian Crisis Analysis Power BI dashboard" loading="lazy">
+                            <span class="dash-count"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> 6 pages</span>
+                            <button class="dash-open" type="button" data-gallery="global-humanitarian" data-start="0" aria-label="View the Global Humanitarian Crisis Analysis Power BI dashboard (6 pages)"><i class="fa-solid fa-expand" aria-hidden="true"></i> View dashboard</button>
+                            <div class="cover-text">
+                                <div class="cover-label">Featured · Data Analysis &amp; Business Intelligence</div>
+                                <h3>Global Humanitarian Crisis Analysis (2015–2026)</h3>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Combined UNHCR refugee data, IDMC internal displacement data and IPC/CH food insecurity data into one analysis. Cleaned and validated the sources in Python, kept displacement stock and new displacements separate, and checked totals against official figures: IDMC matched 100%, but the UNHCR extract covered only 52% of end-2024 refugees, so the dashboard documents the gap and uses the most complete period. Built a star schema with 66 DAX measures and a 6-page Power BI dashboard in UNHCR and WFP colours; every KPI was re-calculated in Python and matches. Key finding: Sudan has the most conflict IDPs (9.1M) and 59% of its analysed population faces crisis-level hunger.</p>
+                            <div class="tags" style="margin-top:15px"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Excel</span><span class="tag">Data Quality</span><span class="tag">Power BI</span><span class="tag">DAX</span></div>
+                            <div class="project-meta"><span>3 sources · 186K rows · 66 measures</span>
+                                <div class="project-links"><button type="button" class="dash-link" data-gallery="global-humanitarian" data-start="0"><i class="fa-solid fa-chart-column"></i> Dashboard</button><a href="https://github.com/mosalih23-c/Global-Humanitarian-Crisis-Analysis" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a><a href="https://github.com/mosalih23-c/Global-Humanitarian-Crisis-Analysis/blob/main/07_Docs/data_quality_report.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> Data Quality</a></div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project featured">
+                        <div class="project-cover has-dash">
                             <img src="assets/dashboards/jarir-financial/01-cover-thumb.webp" alt="Jarir Financial Performance Analysis Power BI dashboard" loading="lazy">
                             <span class="dash-count"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> 5 pages</span>
                             <button class="dash-open" type="button" data-gallery="jarir-financial" data-start="0" aria-label="View the Jarir Financial Performance Analysis Power BI dashboard (5 pages)"><i class="fa-solid fa-expand" aria-hidden="true"></i> View dashboard</button>
@@ -1468,6 +1486,17 @@
         // ---------- Project dashboards viewer ----------
         const DASH = "assets/dashboards/";
         const dashboards = {
+            "global-humanitarian": {
+                title: "Global Humanitarian Crisis Analysis",
+                pages: [
+                    ["global-humanitarian/01-overview", "Overview"],
+                    ["global-humanitarian/02-refugees-asylum", "Refugees & Asylum"],
+                    ["global-humanitarian/03-internal-displacement", "Internal Displacement"],
+                    ["global-humanitarian/04-food-insecurity", "Food Insecurity"],
+                    ["global-humanitarian/05-crisis-nexus", "Crisis Nexus"],
+                    ["global-humanitarian/06-data-quality", "Data Quality & Method"]
+                ]
+            },
             airline: {
                 title: "Airline Performance Analysis",
                 pages: [
